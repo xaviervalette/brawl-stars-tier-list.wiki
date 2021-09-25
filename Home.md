@@ -98,6 +98,46 @@ startTime: 20210925T020000.000Z
     winRate: 0.891
     pickNumber: 46
 ...
+
+#23h
+---
+- teamStats:
+    brawlers:
+    - GENE
+    - RICO
+    - TARA
+    pickRate: 0.015
+    winNumbers: 65
+    winRate: 0.756
+    pickNumber: 86
+- teamStats:
+    brawlers:
+    - BEA
+    - LEON
+    - RICO
+    pickRate: 0.013
+    winNumbers: 54
+    winRate: 0.72
+    pickNumber: 75
+- teamStats:
+    brawlers:
+    - ASH
+    - FRANK
+    - POCO
+    pickRate: 0.014
+    winNumbers: 53
+    winRate: 0.646
+    pickNumber: 82
+- teamStats:
+    brawlers:
+    - ASH
+    - BEA
+    - TARA
+    pickRate: 0.012
+    winNumbers: 49
+    winRate: 0.742
+    pickNumber: 66
+...
 ```
 
 ##### Leaderboard DE, IT, ES
