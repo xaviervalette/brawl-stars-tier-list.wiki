@@ -3,7 +3,14 @@
 ### Test 20210925
 #### Event
 ```yaml
-{"endTime": "20210926T020000.000Z", "event": {"map": "Sticky Notes", "id": 15000413, "mode": "brawlBall"}, "startTime": "20210925T020000.000Z"}
+---
+endTime: 20210926T020000.000Z
+event:
+  map: Sticky Notes
+  id: 15000413
+  mode: brawlBall
+startTime: 20210925T020000.000Z
+...
 ```
 
 #### Output
