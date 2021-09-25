@@ -58,7 +58,7 @@ startTime: 20210925T020000.000Z
     pickNumber: 37
 ```
 
-#### Leaderboard FR, DE, IT, ES
+##### Leaderboard FR, DE, IT, ES
 ```yaml
 ---
 - teamStats:
@@ -100,7 +100,7 @@ startTime: 20210925T020000.000Z
 ...
 ```
 
-#### Leaderboard DE, IT, ES
+##### Leaderboard DE, IT, ES
 ```yaml
 ---
 - teamStats:
