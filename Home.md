@@ -17,7 +17,6 @@ startTime: 20210925T020000.000Z
 ##### FR leaderboard
 ```yaml
 ---
----
 - teamStats:
     brawlers:
     - BIBI
