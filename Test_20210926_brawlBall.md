@@ -1,4 +1,4 @@
-# Test_20210926_Brawlball
+# Test_20210926_brawlBall
 ## FR, ES, IT, DE, global
 ```yaml
 ---
