@@ -14,7 +14,8 @@
 
 ## Events
 ### Gem Grab
-- Hard Rock Mine
+#### Hard Rock Mine
+##### Event
 ```yaml
 ---
 event:
@@ -22,6 +23,32 @@ event:
   id: 15000007
   mode: gemGrab
 ...
+```
+##### Best teams
+``` yaml
+- teamStats:
+    winNumber: 12
+    pickRate: 0.211
+    brawlers:
+      - LEON
+      - PIPER
+      - SPIKE
+    winRate: 1
+    pickNumber: 12
+- teamStats:
+    winNumber: 1
+    pickRate: 0.105
+    brawlers:
+      - PIPER
+      - SANDY
+      - SPROUT
+    winRate: 0.167
+    pickNumber: 6
+
+[...]
+
+- overall:
+    numberDiffTeams: 13
 ```
 - Crystal Arcade
 ```yaml
