@@ -67,6 +67,7 @@ event:
 ### Heist
 ### Brawl Ball
 ### Hot Zone
+"event": {"map": "Dueling Beetles", "id": 15000306, "mode": "hotZone"}}
 ### Bounty
 
 
