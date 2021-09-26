@@ -1,6 +1,13 @@
 # Brawl Stars tier list - Wiki
-
 ***
+- [Brawl Stars tier list - Wiki](#brawl-stars-tier-list---wiki)
+  * [Tests](#tests)
+    + [Test 20210925](#test-20210925)
+      - [Event](#event)
+      - [Output](#output)
+        * [FR leaderboard](#fr-leaderboard)
+        * [Leaderboard FR, DE, IT, ES](#leaderboard-fr--de--it--es)
+        * [Leaderboard DE, IT, ES](#leaderboard-de--it--es)
 
 ## Tests
 ### Test 20210925
