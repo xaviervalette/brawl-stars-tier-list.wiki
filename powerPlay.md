@@ -13,7 +13,35 @@
 * https://api.brawlstars.com/v1/rankings/global/powerplay/seasons/105
 
 ## Events
-Duelinggs Beetles
+### Gem Grab
+- Hard Rock Mine
+```yaml
+---
+event:
+  map: Hard Rock Mine
+  id: 15000007
+  mode: gemGrab
+...
+```
+- Crystal Arcade
+```yaml
+event:
+  map: Crystal Arcade
+  id: 15000008
+  mode: gemGrab
+```
+- Undermine
+```yaml
+event:
+  map: Undermine
+  id: 15000011
+  mode: gemGrab
+```
+### Heist
+### Brawl Ball
+### Hot Zone
+### Bounty
+
 
 ## Output
 * Seasons
