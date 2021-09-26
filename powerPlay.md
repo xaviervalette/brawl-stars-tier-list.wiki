@@ -1895,3 +1895,10 @@ paging:
   cursors: {}
 ...
 ```
+
+## Stats
+XXX games from the global ranking are powerPlay games:
+* YYY are soloRanked
+* ZZZ are teamRanked
+
+AAA different teams are in the battlelogs of the global ranking.
